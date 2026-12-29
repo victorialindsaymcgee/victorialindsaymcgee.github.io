@@ -87,6 +87,8 @@ publication_category:
     title: 'Conference Papers'
   lay:
     title: 'Lay Media'
+  theses:
+    title: 'Doctoral Thesis'
 
 portfolio_category:
   projects:
