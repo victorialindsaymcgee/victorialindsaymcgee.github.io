@@ -3,7 +3,7 @@
 title: "Dissecting the genetic architecture of equine exertional rhabdomyolysis"
 collection: publications
 category: theses
-permalink: /publication/2023-lindsay-phd-thesis
+permalink: /publications/2023-lindsay-phd-thesis
 excerpt: "PhD thesis investigating the genetic architecture, disease heterogeneity and genetic susceptibility of equine recurrent exertional rhabdomyolysis."
 date: 2023-07-12
 venue: "PhD thesis, Royal Veterinary College, University of London"
