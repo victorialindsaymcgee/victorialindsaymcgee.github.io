@@ -42,7 +42,7 @@ Qualifications
 * BA<sub>(Hons)</sub> Upper Second Class in Preclinical Veterinary Studies with Natural Sciences - University of Cambridge, 2012
 * MSc in Equine Science with Merit - University of Edinburgh, 2017
 * MSc in Instrumental Analytical Science (DNA Analysis, Proteomics and Metabolomics) with Distinction - Robert Gordon University, 2018
-* PhD titled 'Dissecting the genetic architecture of equine exertional rhabdomyolysis' - Royal Veterinary College, 2023 (Winner of the 2023 RVC McKeever Prize for Best Original Research)
+* PhD titled 'Dissecting the genetic architecture of equine exertional rhabdomyolysis' - Royal Veterinary College, 2023 (Winner of the 2023 RVC McKeever Prize for Best Original Research) [View thesis – Open Access](https://doi.org/10.5281/zenodo.25769072)
 * Postgraduate Certificate in Academic Practice - University of Edinburgh, 2027 (Expected)
 
 Employment
