@@ -24,7 +24,7 @@ I then completed a PhD at the Royal Veterinary College investigating the genomic
 
   <p>
     I was awarded the 2023 RVC McKeever Prize for the Graduating PhD Student
-    with the Best Original Research Paper.
+    with the Best Original Research Paper. [View thesis – Open Access](https://doi.org/10.5281/zenodo.25769072)
   </p>
 </div>
 
